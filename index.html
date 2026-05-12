@@ -1,0 +1,327 @@
+```html
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Züleyha Çam - Portfolyo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .font-playfair {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Özel uçuşan animasyon */
+        @keyframes float {
+            0% {
+                transform: translateY(0px) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-15px) rotate(5deg);
+            }
+
+            100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .animate-float-delayed {
+            animation: float 7s ease-in-out infinite 2s;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bgMain: '#FFF8F0', // Ferah Krem
+                        dustPink: '#FCE7F3', // Hafif Toz Pembe
+                        palePink: '#FDF2F8', // Çok Uçuk Pembe
+                        lilac: '#E9D5FF', // Yumuşak Eflatun
+                        mint: '#ECFCCB', // Uçuk Nane Yeşili
+                        darkLilac: '#6B21A8', // Koyu Eflatun
+                        warmBrown: '#78350F', // Sıcak Kahve
+                        roseGold: '#BF8B67', // Rose Gold / Sıcak Bronz
+                        roseGoldHover: '#D2AC95', // Parlak Rose Gold (Hover)
+                        timelinePink: '#F472B6', // Canlı Toz Pembe
+                        timelineMint: '#4ADE80', // Canlı Nane Yeşili
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-bgMain text-warmBrown antialiased selection:bg-roseGold selection:text-white overflow-x-hidden">
+
+    <!-- Navbar -->
+    <header class="fixed w-full top-0 z-50 bg-bgMain/80 backdrop-blur-md border-b border-dustPink/60">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 hover:opacity-80 transition-opacity duration-300">
+                <div
+                    class="w-10 h-10 rounded-full bg-dustPink shadow-sm border-2 border-white flex items-center justify-center overflow-hidden">
+                    <img src="profil.jpg" alt="Züleyha Çam" class="w-full h-full object-cover">
+                </div>
+                <span class="text-2xl font-bold text-darkLilac tracking-wide font-playfair italic">Züleyha Çam</span>
+            </a>
+            <nav class="hidden md:flex gap-8 text-sm font-semibold text-warmBrown">
+                <a href="#hakkimda" class="hover:text-darkLilac transition-colors duration-300">Hakkımda</a>
+                <a href="#yetenekler" class="hover:text-darkLilac transition-colors duration-300">Yetenekler</a>
+                <a href="#projeler" class="hover:text-darkLilac transition-colors duration-300">Projeler</a>
+                <a href="#iletisim" class="hover:text-darkLilac transition-colors duration-300">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-dustPink pt-40 pb-32 px-6 rounded-b-[4rem] overflow-hidden">
+
+        <!-- Decorative Elements -->
+        <svg class="absolute top-20 left-10 w-16 h-16 text-roseGold/30 animate-float" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+        </svg>
+        <svg class="absolute bottom-20 right-16 w-24 h-24 text-lilac/60 animate-float-delayed" viewBox="0 0 24 24"
+            fill="currentColor">
+            <circle cx="12" cy="12" r="10" />
+        </svg>
+        <svg class="absolute top-40 right-20 w-12 h-12 text-timelinePink/30 animate-pulse" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+        </svg>
+
+        <div class="relative max-w-4xl mx-auto flex flex-col items-center text-center z-10">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-darkLilac tracking-tight mb-6 drop-shadow-sm">
+                Merhaba, Ben Züleyha!
+            </h1>
+            <p class="text-xl md:text-2xl text-warmBrown/90 mb-12 max-w-2xl font-medium">
+                %100 İngilizce Bilgisayar Mühendisliği Öğrencisi
+            </p>
+            <a href="#projeler"
+                class="bg-roseGold hover:bg-roseGoldHover text-white font-bold text-lg px-10 py-5 rounded-full transition-all duration-300 transform hover:-translate-y-1 shadow-[0_8px_25px_rgba(191,139,103,0.4)] hover:shadow-[0_12px_30px_rgba(210,172,149,0.6)]">
+                Projelerime Göz At
+            </a>
+        </div>
+    </section>
+
+    <!-- Hakkımda & Eğitim Section -->
+    <section id="hakkimda" class="relative max-w-6xl mx-auto px-6 py-32 scroll-mt-20">
+
+        <!-- Yuvarlatılmış ve Gölgeli Eflatun Kart -->
+        <div
+            class="flex flex-col lg:flex-row gap-16 items-start bg-lilac p-10 md:p-16 rounded-[3rem] shadow-xl border border-white/50 relative">
+
+            <!-- Abstract Deco inside card -->
+            <svg class="absolute -top-10 -right-10 w-40 h-40 text-white/20 animate-float" viewBox="0 0 24 24"
+                fill="currentColor">
+                <circle cx="12" cy="12" r="12" />
+            </svg>
+
+            <!-- Sol Sütun: Fotoğraf & Bio -->
+            <div class="lg:w-1/2 space-y-10 z-10">
+                <div
+                    class="w-48 h-48 rounded-full bg-white shadow-lg border-4 border-dustPink flex items-center justify-center overflow-hidden mx-auto lg:mx-0">
+                    <img src="profil.jpg" alt="Züleyha Çam" class="w-full h-full object-cover">
+                </div>
+
+                <div class="space-y-4 text-lg md:text-xl leading-relaxed font-medium text-darkLilac">
+                    <!-- HAKKIMDA KISMI BAŞLANGICI -->
+                    <p>
+                        Bilgisayar Mühendisliği eğitimim boyunca edindiğim mühendislik disiplinini, yaratıcı problem
+                        çözme yeteneğiyle harmanlamayı hedefliyorum. Özellikle algoritma tasarımı ve verimli sistemler
+                        kurgulamak üzerine yoğunlaşıyor; karmaşık problemleri temiz, düzenli ve odaklı çözümlere
+                        dönüştürmekten büyük keyif alıyorum. Teknolojinin hayatı kolaylaştıran gücüne inanıyor ve bu
+                        vizyonla, detaylara önem verdiğim yenilikçi projeler üretmek için kendimi sürekli
+                        geliştiriyorum.
+                    </p>
+                    <!-- HAKKIMDA KISMI BİTİŞİ -->
+                </div>
+            </div>
+
+            <!-- Sağ Sütun: Eğitim Zaman Çizelgesi -->
+            <div
+                class="lg:w-1/2 w-full z-10 bg-white/40 p-8 rounded-[2rem] backdrop-blur-sm border border-white/60 shadow-sm">
+                <div class="flex items-center gap-4 mb-10">
+                    <div class="p-3 bg-white rounded-2xl shadow-sm text-timelinePink">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-3xl font-bold text-darkLilac">Eğitim Geçmişi</h3>
+                </div>
+
+                <!-- Rengarenk Uçuşan Timeline -->
+                <div class="relative border-l-4 border-timelinePink ml-6 space-y-10 pb-4">
+
+                    <!-- Item 1: Rose Gold Dot -->
+                    <div class="relative pl-8 group">
+                        <div
+                            class="absolute w-5 h-5 bg-roseGold rounded-full -left-[12px] top-1 ring-4 ring-white shadow-md group-hover:scale-125 transition-transform duration-300">
+                        </div>
+                        <h4 class="text-xl font-bold text-darkLilac">Karabük Üniversitesi - %100 İngilizce Bilgisayar
+                            Mühendisliği</h4>
+                        <span
+                            class="inline-block px-5 py-2 mt-3 text-sm font-bold bg-dustPink text-darkLilac rounded-full border border-timelinePink/30 shadow-sm">
+                            Devam Ediyor
+                        </span>
+                    </div>
+
+                    <!-- Item 2: Mint Green Dot -->
+                    <div class="relative pl-8 group">
+                        <div
+                            class="absolute w-4 h-4 bg-timelineMint rounded-full -left-[10px] top-2 ring-4 ring-white shadow-md group-hover:scale-125 transition-transform duration-300">
+                        </div>
+                        <h4
+                            class="text-lg font-semibold text-warmBrown group-hover:text-darkLilac transition-colors duration-300">
+                            Bal Koleji</h4>
+                    </div>
+
+                    <!-- Item 3: Rose Gold Dot -->
+                    <div class="relative pl-8 group">
+                        <div
+                            class="absolute w-4 h-4 bg-roseGold rounded-full -left-[10px] top-2 ring-4 ring-white shadow-md group-hover:scale-125 transition-transform duration-300">
+                        </div>
+                        <h4
+                            class="text-lg font-semibold text-warmBrown group-hover:text-darkLilac transition-colors duration-300">
+                            Vedat Topçuoğlu Anadolu Lisesi</h4>
+                    </div>
+
+                    <!-- Item 4: Mint Green Dot -->
+                    <div class="relative pl-8 group">
+                        <div
+                            class="absolute w-4 h-4 bg-timelineMint rounded-full -left-[10px] top-2 ring-4 ring-white shadow-md group-hover:scale-125 transition-transform duration-300">
+                        </div>
+                        <h4
+                            class="text-lg font-semibold text-warmBrown group-hover:text-darkLilac transition-colors duration-300">
+                            O. Vicdan Ahmet Güner Ortaokulu</h4>
+                    </div>
+
+                    <!-- Item 5: Rose Gold Dot -->
+                    <div class="relative pl-8 group">
+                        <div
+                            class="absolute w-4 h-4 bg-roseGold rounded-full -left-[10px] top-2 ring-4 ring-white shadow-md group-hover:scale-125 transition-transform duration-300">
+                        </div>
+                        <h4
+                            class="text-lg font-semibold text-warmBrown group-hover:text-darkLilac transition-colors duration-300">
+                            Edebali İlköğretim Okulu</h4>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Yetenekler Section (Pale Pink Background) -->
+    <section id="yetenekler"
+        class="relative bg-palePink py-24 rounded-[4rem] my-12 mx-4 md:mx-12 overflow-hidden shadow-sm">
+
+        <svg class="absolute top-10 left-20 w-12 h-12 text-timelineMint/40 animate-float" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+        </svg>
+
+        <h2 class="text-4xl font-extrabold text-darkLilac mb-12 text-center relative z-10">Yetenekler ve Araçlar</h2>
+
+        <div class="flex flex-wrap justify-center gap-5 max-w-4xl mx-auto px-6 relative z-10">
+            <!-- Güncellenmiş Yetenek Etiketleri -->
+            <span
+                class="px-8 py-4 bg-mint rounded-full shadow-md text-darkLilac font-bold text-lg hover:scale-110 hover:rotate-2 hover:shadow-lg transition-all duration-300 cursor-default">SQL</span>
+            <span
+                class="px-8 py-4 bg-dustPink rounded-full shadow-md text-darkLilac font-bold text-lg hover:scale-110 hover:-rotate-2 hover:shadow-lg transition-all duration-300 cursor-default">C</span>
+            <span
+                class="px-8 py-4 bg-lilac rounded-full shadow-md text-darkLilac font-bold text-lg hover:scale-110 hover:rotate-2 hover:shadow-lg transition-all duration-300 cursor-default">Oracle</span>
+            <span
+                class="px-8 py-4 bg-mint rounded-full shadow-md text-darkLilac font-bold text-lg hover:scale-110 hover:-rotate-2 hover:shadow-lg transition-all duration-300 cursor-default">Excel</span>
+            <span
+                class="px-8 py-4 bg-dustPink rounded-full shadow-md text-darkLilac font-bold text-lg hover:scale-110 hover:rotate-2 hover:shadow-lg transition-all duration-300 cursor-default">HTML</span>
+            <span
+                class="px-8 py-4 bg-lilac rounded-full shadow-md text-darkLilac font-bold text-lg hover:scale-110 hover:-rotate-2 hover:shadow-lg transition-all duration-300 cursor-default">CSS</span>
+        </div>
+    </section>
+
+    <!-- Projeler Section -->
+    <section id="projeler" class="relative max-w-6xl mx-auto px-6 py-24 scroll-mt-20">
+
+        <svg class="absolute top-0 right-10 w-20 h-20 text-roseGold/20 animate-float-delayed" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+        </svg>
+
+        <h2 class="text-4xl font-extrabold text-darkLilac mb-14 text-center">Projeler</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-4xl mx-auto">
+
+            <!-- Proje Kartı: Çok yuvarlak (rounded-3xl), gölgeli, interaktif (hover:scale-105) -->
+            <div
+                class="bg-white p-10 rounded-[2.5rem] shadow-[0_10px_40px_rgb(252,231,243,0.8)] hover:shadow-[0_15px_50px_rgb(233,213,255,1)] hover:scale-105 transition-all duration-300 group cursor-pointer border border-dustPink">
+                <div
+                    class="w-14 h-14 bg-dustPink rounded-2xl flex items-center justify-center mb-6 text-darkLilac group-hover:bg-roseGold group-hover:text-white transition-colors duration-300">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="text-3xl font-bold text-darkLilac mb-5 group-hover:text-roseGold transition-colors">Zes -
+                    Market & Kurye Otomasyonu</h3>
+                <p class="text-warmBrown/90 mb-8 font-medium leading-relaxed text-lg">
+                    Siparişlerin kuryelerle eşleştiği, gerçek zamanlı envanter takibi yapılabilen online market sistemi.
+                </p>
+                <a href="https://github.com/ZuleyhaCam" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center gap-3 text-base font-bold text-white bg-roseGold hover:bg-roseGoldHover px-6 py-3 rounded-full transition-colors duration-300 shadow-md">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd"
+                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                            clip-rule="evenodd" />
+                    </svg>
+                    GitHub'da İncele
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="iletisim" class="mt-20 border-t-4 border-dustPink bg-white">
+        <div class="max-w-6xl mx-auto px-6 py-20 flex flex-col items-center gap-8 relative overflow-hidden">
+
+            <svg class="absolute top-10 left-1/4 w-10 h-10 text-mint/60 animate-float" viewBox="0 0 24 24"
+                fill="currentColor">
+                <circle cx="12" cy="12" r="10" />
+            </svg>
+
+            <h2 class="text-3xl font-extrabold text-darkLilac">İletişim</h2>
+            <p class="text-warmBrown font-medium text-lg text-center max-w-md">
+                Yeni bir proje fikriniz mi var veya sadece merhaba mı demek istiyorsunuz?
+            </p>
+            <a href="mailto:zuleyha@example.com"
+                class="bg-roseGold hover:bg-roseGoldHover text-white font-bold text-lg px-10 py-5 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1">
+                Bana Ulaşın
+            </a>
+            <p class="text-sm font-semibold text-warmBrown/50 mt-10">
+                &copy; 2026 Züleyha Çam. Tüm hakları saklıdır.
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
+```
